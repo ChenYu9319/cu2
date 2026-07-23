@@ -1,4 +1,4 @@
-import ReactComponent from "./component-lesson/ReactComponent";
+import ReactComponent from "./ReactComponent";
 
 function UsingReactComponent()
 {
